@@ -1,0 +1,17 @@
+
+
+# LangGraph / LangChain
+langgraph>=0.0.20
+langchain>=0.1.0
+# Qdrant
+qdrant-client>=1.7.0
+# FastAPI + server + file uploads
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+# PDF extraction
+pypdf>=3.17.0
+# Embeddings
+sentence-transformers>=2.2.2
+# Utilities
+python-dotenv>=1.0.0
